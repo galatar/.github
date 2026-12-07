@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://galatar.com">
-    <img src="https://galatar.com/favicon.png" alt="Galatar" width="96">
+    <img src="https://raw.githubusercontent.com/galatar/.github/main/profile/logo.png" alt="Logo de Galatar: una torre roja bajo una estrella" width="120">
   </a>
 </p>
 
